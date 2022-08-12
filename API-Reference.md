@@ -99,3 +99,31 @@ Handles a shutdown neatly and disconnects the vehicles
 #### Raises
 + [`DisconnectTimedoutException`](#DisconnectTimedoutException): A disconnection attempt timed out
 + [`DisconnectFailedException`](#DisconnectFailedException): A disconnection attempt failed for unspecific reasons
+
+## Vehicle
++ on_track_piece_change
+
++ wait_for_track_change
++ connect
++ disconnect
++ setSpeed
++ stop
++ changeLane
++ changePosition
++ turn
++ getLane
++ align
++ trackPieceChange
++ removeTrackPieceWatcher
++ ping
++ pong
+
++ is_connected
++ current_track_piece
++ map
++ map_position
++ road_offset
++ speed
++ current_lane3
++ current_lane4
++ id
